@@ -1,49 +1,183 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
 	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title> P1_DAVID PAGINA WEB </title>
+	<title>Tech SUmmit 2026</title>
 </head>
+
 <body>
-	<h1>David Vela<h1>
-	<h2>Estudiante</h2>
-	<p> Hola soy una persona dedicada a la <b>computacion</b> y las tecnologias de hoy en día. Me encantan los <i>perros</i> y los perritos calientes</p>
-	<h3>Mis gustos:</h3>
-	<ul>
-		<li>Chocolate</li>
-		<li>Fresa</li>
-		<li>Tuti fruti</li>
-	</ul>
-	<img src="https://upload.wikimedia.org/wikipedia/commons/f/f3/Gatos.jpg"
-	alt="Foto de perfil" 
-	width="200"
-	heigth="200"
-	>
-	<div
-	class ="Tarjeta"
-	style="font-family: sans-serif;
-		   text-align: center;
-		   background: #f0f0f0;
-		   padding: 20px"
-	>
-		<br>
-		<h3>Contacto</h3>
-		<p>Envíame correo o visitame:
-			<a 
-				href="https://google.com"
-				target="_blank"
-			>
-				<br>
-				<br>
-				Mi perfil, pica aquí</a>
-			</a>
+	<header>
+		<h1>Tech Summit 2026</h1>
+		<nav>
+			<a href="#info">
+			Informacion | </a>
+			<a href="#Agenda">
+			Agenda | </a>
+			<a href="#registro">
+			Registro </a>
+
+		</nav>
+
+	</header>
+	<main>
+		<section id="info">
+			<h2>El evento del año</h2>
+			<br>
+			<p> Descubre las ultimas tendencias en IA y desarrollo WEB</p>
+			<br>
+			<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Dall-e_3_%28jan_%2724%29_artificial_intelligence_icon.png/250px-Dall-e_3_%28jan_%2724%29_artificial_intelligence_icon.png"
+			width="200"
+			alt="Imagen de la IA de la wikipedia">
+			<h3>Video Teaser</h3>
+			<iframe 
+				width="560"
+				height="415"
+				src="https://www.youtube.com/watch?v=ds-3iZBpaHE"
+				title="Video de perros"
+				style="border:0"
+				allowfullscreen>
+			</iframe>				
+			<h3>Datos Clave</h3>
+			<dl>
+				<dt>Ubicación</dt>
+				<dd>Palacio de Congresos, Madrid.</dd>
+				<dt>Fecha</dt>
+				<dd>15 de Octubre, 2025</dd>
+			</dl>
+		</section>
+		<section id="agenda">
+			<h2>Agenda del día</h2>
+			<table border="1" width="100%">
+				<thead>
+					<tr>
+						<th>Hora</th>
+						<th>Charla</th>
+						<th>Sala</th>
+					</tr>
+				</thead>
+				<tbody>
+					<tr>
+						<td>09:00</td>
+						<td>Keynote de Aperture</td>
+						<td>Auditorio A</td>
+					</tr>
+					<tr>
+						<td>11:00</td>
+						<td>Inteligencia Artificial</td>
+						<td>Sala Beta</td>
+					</tr>
+					<tr>
+						<td>14:00</td>
+						<td colspan="2" align="center">Pausa para comida (buffet libre)</td>
+					</tr>
+				</tbody>
+			</table>
+			<h3>Preguntas Frecuentes (FAQ)</h3>
+			<details>
+				<summary>¿El evento es gratuito?</summary>
+				<p>No pero tenemos beca para estudiantes</p>
+			</details>
+			<details>
+				<summary>
+					¿Hay código de vestimenta?
+				</summary>
+				<p>Ven como quieras, somos <programadores</p>
+			</details>
+			<figure>
+				<blockquote cite="https://i.pinimg.com/originals/73/70/aa/7370aaba6a2f2b75429ab621c818843c.jpg">
+		originals			"El segundo mejor perro que he tenido en mi vida, era un perro-conejo"
+				</blockquote>
+				<figcaption>David Vela, dueño del perro</figcaption>
+			</figure>
+			
+		</section>
+		<hr>
+		<section id="registro">
+			<h2> Inscribete ahora</h2>
+			<form action="#" method="post"></form>
+		</section>
+		<fieldset>
+			<legend>Datos Personales</legend>
+			<label for="nombre">Nombre Completo</label>
+			<input type="text" id="nombre" required placeholder="Tu nombre">
+			<br><br>
+			<label for="email">Email Corporativo:</label>
+			<input type="email" id="email"
+			name="email" required>
+			<br><br>
+			<label for="movil"> Movil(9 dígitos):</label>
+			<input type="tel" id="movil" name="movil" pattern="[0-9]{9}" title="Debe contener 9 números">
+			<br><br>
+		</fieldset>
+		<fieldset>
+			<legend>Preferencias del Evento</legend>
+			<label for="taller">Elige un taller:</label>
+			<select id="taller" name="taller">
+				<option value="" disabled selected>-- Selecciona una opción --</option>
+				<option value="html">HTML Avanzado</option>
+				<option value="css">CSS Grid</option>
+				<option value="js">JavaScript</option>
+			</select>
+			<br><br>
+			<p>Nivel de experencia:</p>
+			<input type="radio" id="jr" name="nivel" value="junior">
+			<label for="jr">Junior</label>
+
+			<input type="radio" id="mid" name="nivel" value="mid">
+			<label for="jr">Mid Level</label>
+
+			<input type="radio" id="sr" name="nivel" value="senior">
+			<label for="sr">Senior</label>
+
+			<br><br>
+
+			
+			<p>Restricciones alimentarias:</p>
+			<input type="checkbox" id="vegan" name="dieta" value="vegano">
+			<label for="vegan">Vegano</label>
+			<input type="checkbox" id="gluten" name="dieta" value="gluten">
+			<label for="gluten">Sin gluten</label>
+			<br><br>
+
+			<label for="llegada">Fecha de llegada</label>
+			<input type="date" id="llegada" name="llegada" min="2025-10-14" max="2025-10-15">
+		</fieldset>
+		<fieldset>
+			<legend>Personaliza tu badge</legend>
+			<label for="color">Color favorito</label>
+			<input type="color"id="color" name="color badge" value="#ff0000">
+			<br><br>
+			<label for = "Felicidad">Nivel de entusiasmo (1-10):</label>
+			<input type="range" id="felicidad" name="entusiasmo" min="1" max="10">
+
+			<p>
+				<label for="pais">País de Origen</label>
+				<input list="paises" id="país" name="pais">
+				<datalist id="paises">
+					<option value="España">
+					<option value="México">
+					<option value="Argentina">
+					<option value="Colombia">
+
+				</datalist>
+			</p>
+
+
+		</fieldset>
+		<p>
+			<label for="comentarios">Comentarios extra:</label><br>
+			<textarea id="comentarios" name="comentarios" rows="4" cols="50" placeholder="Escriba aquí..."></textarea>
 		</p>
-	</div>
-<footer>
-	<small>
-		Copyright 2026-Mi primera pagina WEB
-	</small>
-</footer>
-</body> 
+			<button type="submit">¡Inscribirme!</button>
+			<button type="reset">Borrar todo</button>
+			
+			</form>
+
+
+
+
+	</main>
+	<footer>© 2026 Tech Summit Corp
+	</footer>
+</body>
 </html>
